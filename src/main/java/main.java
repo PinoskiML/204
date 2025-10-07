@@ -9,7 +9,7 @@ public class main {
 
         Person clonedPerson = PersonsList.clone(person2);
 
-        // Write the cloned person to a file
+
         PersonsList.writeToFile(clonedPerson, "lab204.txt");
 
     }
